@@ -1,5 +1,49 @@
 # Escapa como puedas 
 
-Escapa como puedas es un juego con formato scape room, se ambienta en 
 
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/logo.png)
+
+
+"Escapa como puedas" es un juego con formato scape room, la historia esta ambienta, en cierta parte, en la situcion actual que hemos vivido con el Covid-19. Para jugar a este scape room son necesarios dos equipos, dichos equipos podrán estar formados por el número de personas que deseemos. Estos dos equipos lucharan entre ellos, respondiendo una serie de preguntas y de esta manera acumulando el mayor número de puntos posibles, El ganador será el equipo que más puntos tenga y tendrá la opción de decidir el destino del mundo que no se revelara hasta la prueba final.
+
+
+## Objetivos del trabajo
+
+1. Poder formar dos equipos independientes y que en ambos equipos se puedan registrar los participantes del mismo.
+2. Crear un juego interactivo y preguntas personalizadas para cada equipo.
+3. Crear distintas opciones de juego para que los equipos puedan decidir en función de su evolución en el juego.
+4. Tener distintos niveles de dificultad diferenciados con un sistema de puntos propio.
+5. Que mantenga a los jugadores entretenidos y los haga pensar en todo momento.
+
+## Funciones del programa
+
+Como usuario de nuestro juego realizar distintas funciones:
+* Registrase como equipo 
+    * Registrarse como miembro del equipo
+
+* Consultar las instrucciones de juego
+
+* Jugar una partida contra otro equipo 
+
+## Instrucciones de juego 
+
+El juego consta de tres niveles de dificultad: fácil, medio y dificil. Aparte tenemos las pruebas finales y como añadido unas preguntas comodin que permitiran a los equipos ganar más puntos o arriesgarse a perderlos.
+
+#### Nivel Fácil
+
+En el nivel fácil hay dos preguntas para cada equipo y el sistema de puntucion es diferente dependiendo del tipo de pregunta.
+Si es una pregunta con opciones de este nivel únicamente tenemos una oportunidad para responder, si respondemos correctamente sumaremos 5ptos.
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
