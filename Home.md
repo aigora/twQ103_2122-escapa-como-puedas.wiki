@@ -51,7 +51,16 @@ Una vez superado las dos preguntas por equipo del nivel fácil pasamos al siguie
 
 #### Nivel Medio
 
-En el nivel medio cambiamos el formato de puntuacion y el de las preguntas, únicamente encontramos preguntas una para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos
+En el nivel medio cambiamos el formato de puntuacion y el de las preguntas, únicamente encontramos preguntas una para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos.
+
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20medio.png)
+
+
+#### Nivel Difícil
+
+En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamnete en la dificultad y en que ambas preguntas respondemos con una cadena de texto por lo que cambia la programación y damos paso al uso de funciones que explicaremos en los siguientes aprtados.
+
+
 
 
 
