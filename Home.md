@@ -36,6 +36,9 @@ Si es una pregunta con opciones de este nivel únicamente tenemos una oportunida
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/preguntaOPCION.png)
 
 
+Si se trata de una pregunta en la cual no tenemos opciones de respuesta el equipo dispone de 5 intentos para acertarla los puntos máximos que se pueden obtener son 5ptos por cada intento se restara 1pto
+
+
 
 
 
