@@ -60,6 +60,12 @@ En el nivel medio cambiamos el formato de puntuacion y el de las preguntas, úni
 
 En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamnete en la dificultad y en que ambas preguntas respondemos con una cadena de texto por lo que cambia la programación y damos paso al uso de funciones que explicaremos en los siguientes aprtados.
 
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20dificil%C3%A7.png)
+
+### Extras 
+
+Una vez hemos superado los tres niveles tenemos la opcion de contestar una pregunta comodin que nos dara 3ptos o no quitara 3ptos. Es totalemnte opcional y cada equipo puede decidir si quiere arriesgarse o no. La  progamación de esta opción es la siguiente:
+
 
 
 
