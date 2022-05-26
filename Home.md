@@ -64,7 +64,25 @@ En este nivel se repite el formato de pregunta y el de puntuación del nivel med
 
 ### Extras 
 
+* COMODÍN 
+
 Una vez hemos superado los tres niveles tenemos la opcion de contestar una pregunta comodin que nos dara 3ptos o no quitara 3ptos. Es totalemnte opcional y cada equipo puede decidir si quiere arriesgarse o no. La  progamación de esta opción es la siguiente:
+
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/comodin.png)
+
+* PREGUNTAS FINALES 
+
+Hay una pregunta final para cada equipo con un valor de 15ptos que consiste en un texto encriptado que se debe resolver. Tenemos dos intentos si respondemos en el primir intento obtendremos la puntuación completa si no se restaran 5ptos por intento.
+
+
+## Recuento final de puntos
+
+
+Una vez hemos superado todos los niveles y el duelo final llegamos a una pantalla final donde se realiza un recuento de puntos de ambos equipos. En este momento se anuncia el equipo ganador y se le presentan dos opciones sobre el final del mundo.
+
+
+
+
 
 
 
