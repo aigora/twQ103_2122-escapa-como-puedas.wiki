@@ -33,10 +33,29 @@ El juego consta de tres niveles de dificultad: fácil, medio y dificil. Aparte t
 
 En el nivel fácil hay dos preguntas para cada equipo y el sistema de puntucion es diferente dependiendo del tipo de pregunta.
 Si es una pregunta con opciones de este nivel únicamente tenemos una oportunidad para responder, si respondemos correctamente sumaremos 5ptos.
+
+
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/preguntaOPCION.png)
 
 
+
 Si se trata de una pregunta en la cual no tenemos opciones de respuesta el equipo dispone de 5 intentos para acertarla los puntos máximos que se pueden obtener son 5ptos por cada intento se restara 1pto
+
+
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20f%C3%A1cil.png)
+
+
+
+Una vez superado las dos preguntas por equipo del nivel fácil pasamos al siguiente nivel de dificultad
+
+
+#### Nivel Medio
+
+En el nivel medio cambiamos el formato de puntuacion y el de las preguntas, únicamente encontramos preguntas una para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos
+
+
+
+
 
 
 
