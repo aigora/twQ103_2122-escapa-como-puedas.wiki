@@ -112,6 +112,9 @@ Hemos utilizado funciones para las preguntas que se contestan con cadenas de car
 
 El uso de ficheros esta aplicado a las instrucciones de juego en el propio menú y a los enunciados de distintas preguntas para que de esta manera ahorrar lineas de codigo y que quede más estructurado y limpio.
 
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/ficheros.png)
+
+
 
 
 
