@@ -4,7 +4,7 @@
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/logo.png)
 
 
-"Escapa como puedas" es un juego con formato scape room, la historia esta ambienta, en cierta parte, en la situcion actual que hemos vivido con el Covid-19. Para jugar a este scape room son necesarios dos equipos, dichos equipos podrán estar formados por el número de personas que deseemos. Estos dos equipos lucharan entre ellos, respondiendo una serie de preguntas y de esta manera acumulando el mayor número de puntos posibles, El ganador será el equipo que más puntos tenga y tendrá la opción de decidir el destino del mundo que no se revelara hasta la prueba final.
+"Escapa como puedas" es un juego con formato scape room, la historia esta ambienta, en cierta parte, en la situación actual que hemos vivido con el Covid-19. Para jugar a este scape room son necesarios dos equipos, dichos equipos podrán estar formados por el número de personas que deseemos. Estos dos equipos lucharan entre ellos, respondiendo una serie de preguntas y de esta manera acumulando el mayor número de puntos posibles, El ganador será el equipo que más puntos tenga y tendrá la opción de decidir el destino del mundo que no se revelara hasta la prueba final.
 
 
 ## Objetivos del trabajo
@@ -17,21 +17,23 @@
 
 ## Funciones del programa
 
-Como usuario de nuestro juego podra realizar distintas funciones:
+Como usuario de nuestro juego podrá realizar distintas funciones:
 * Registrase como equipo 
-    * Registrarse como miembro del equipo
+    * Registrarse como miembro del equipo.
 
-* Consultar las instrucciones de juego
+* Consultar las instrucciones de juego.
 
-* Jugar una partida contra otro equipo 
+* Jugar una partida contra otro equipo. 
+
+* Posibilidad de salir del juego.
 
 ## Instrucciones de juego 
 
-El juego consta de tres niveles de dificultad: fácil, medio y dificil. Aparte tenemos las pruebas finales y como añadido unas preguntas comodin que permitiran a los equipos ganar más puntos o arriesgarse a perderlos.
+El juego consta de tres niveles de dificultad: fácil, medio y difícil. Aparte tenemos las pruebas finales y como añadido unas preguntas comodín que permitirán a los equipos ganar más puntos o arriesgarse a perderlos.
 
 #### Nivel Fácil
 
-En el nivel fácil hay dos preguntas para cada equipo y el sistema de puntucion es diferente dependiendo del tipo de pregunta.
+En el nivel fácil hay dos preguntas para cada equipo y el sistema de puntación es diferente dependiendo del tipo de pregunta.
 Si es una pregunta con opciones de este nivel únicamente tenemos una oportunidad para responder, si respondemos correctamente sumaremos 5ptos.
 
 
@@ -39,14 +41,14 @@ Si es una pregunta con opciones de este nivel únicamente tenemos una oportunida
 
 
 
-Si se trata de una pregunta en la cual no tenemos opciones de respuesta el equipo dispone de 5 intentos para acertarla los puntos máximos que se pueden obtener son 5ptos, por cada intento se restara 1pto
+Si se trata de una pregunta en la cual no tenemos opciones de respuesta el equipo dispone de 5 intentos para acertarla los puntos máximos que se pueden obtener son 5ptos, por cada intento se restara 1pto.
 
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20f%C3%A1cil.png)
 
 
 
-Una vez superadas las dos preguntas por equipo del nivel fácil pasamos al siguiente nivel de dificultad
+Una vez superadas las dos preguntas por equipo del nivel fácil pasamos al siguiente nivel de dificultad.
 
 
 #### Nivel Medio
@@ -66,7 +68,7 @@ En este nivel se repite el formato de pregunta y el de puntuación del nivel med
 
 * COMODÍN 
 
-  Una vez hemos superado los tres niveles tenemos la opcion de contestar una pregunta comodin donde se podran ganar 3ptos o perder 3ptos. Es totalemnte opcional y cada equipo puede decidir si quiere arriesgarse o no. La  progamación de esta opción es la siguiente:
+  Una vez hemos superado los tres niveles tenemos la opción de contestar una pregunta comodín donde se podrán ganar 3ptos o perder 3ptos. Es totalmente opcional y cada equipo puede decidir si quiere arriesgarse o no. La programación de esta opción es la siguiente:
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/comodin.png)
 
@@ -110,7 +112,7 @@ Hemos utilizado funciones para las preguntas que se contestan con cadenas de car
 
 *Ficheros*
 
-El uso de ficheros esta aplicado a las instrucciones de juego en el propio menú y a los enunciados de distintas preguntas para que de esta manera ahorrar lineas de codigo y que quede más estructurado y limpio.
+El uso de ficheros esta aplicado a las instrucciones de juego en el propio menú y a los enunciados de distintas preguntas para que de esta manera ahorrar líneas de código y que quede más estructurado y limpio.
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/ficheros.png)
 
