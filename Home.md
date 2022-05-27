@@ -62,7 +62,10 @@ En el nivel medio cambiamos el formato de puntuación y el de las preguntas, enc
 
 En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamente en la dificultad y en que únicamente habrá una pregunta con un valor de 15ptos que consiste en resolver un texto encriptado y un solo intento para acertarla. Si se falla esta restara 3ptos a la puntuación final.
 
-![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20dificil%C3%A7.png)
+
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/encriptado.png)
+
+
 
 ### Extras 
 
