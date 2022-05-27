@@ -78,7 +78,11 @@ Hay una pregunta final para cada equipo con un valor de 15ptos que consiste en u
 ## Recuento final de puntos
 
 
-Una vez hemos superado todos los niveles y el duelo final llegamos a una pantalla final donde se realiza un recuento de puntos de ambos equipos. En este momento se anuncia el equipo ganador y se le presentan dos opciones sobre el final del mundo.
+Una vez hemos superado todos los niveles y el duelo final llegamos a una pantalla final donde se realiza un recuento de los puntos de ambos equipos. En este momento se anuncia el equipo ganador y se le presentan dos opciones sobre el final del mundo.
+
+* Situación en caso de empate 
+
+Si se diera la situación de que ambos equipos tuvieran el mismo número de puntos y por lo tanto estuvieran empatados. Hemos creado un desempate a través de un juego de piedra, papel, tijera donde dos juegadores de ambos equipos se enfrentan por la victoria final.
 
 
 
