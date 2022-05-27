@@ -17,7 +17,7 @@
 
 ## Funciones del programa
 
-Como usuario de nuestro juego realizar distintas funciones:
+Como usuario de nuestro juego podra realizar distintas funciones:
 * Registrase como equipo 
     * Registrarse como miembro del equipo
 
@@ -39,26 +39,26 @@ Si es una pregunta con opciones de este nivel únicamente tenemos una oportunida
 
 
 
-Si se trata de una pregunta en la cual no tenemos opciones de respuesta el equipo dispone de 5 intentos para acertarla los puntos máximos que se pueden obtener son 5ptos por cada intento se restara 1pto
+Si se trata de una pregunta en la cual no tenemos opciones de respuesta el equipo dispone de 5 intentos para acertarla los puntos máximos que se pueden obtener son 5ptos, por cada intento se restara 1pto
 
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20f%C3%A1cil.png)
 
 
 
-Una vez superado las dos preguntas por equipo del nivel fácil pasamos al siguiente nivel de dificultad
+Una vez superadas las dos preguntas por equipo del nivel fácil pasamos al siguiente nivel de dificultad
 
 
 #### Nivel Medio
 
-En el nivel medio cambiamos el formato de puntuacion y el de las preguntas, únicamente encontramos preguntas una para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos.
+En el nivel medio cambiamos el formato de puntuacion y el de las preguntas, únicamente encontramos una pregunta para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos.
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20medio.png)
 
 
 #### Nivel Difícil
 
-En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamnete en la dificultad y en que ambas preguntas respondemos con una cadena de texto por lo que cambia la programación y damos paso al uso de funciones que explicaremos en los siguientes aprtados.
+En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamnete en la dificultad y en que ambas preguntas respondemos con una cadena de texto por lo que cambia la programación y damos paso al uso de funciones que explicaremos en los siguientes apartados.
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20dificil%C3%A7.png)
 
@@ -66,13 +66,13 @@ En este nivel se repite el formato de pregunta y el de puntuación del nivel med
 
 * COMODÍN 
 
-Una vez hemos superado los tres niveles tenemos la opcion de contestar una pregunta comodin que nos dara 3ptos o no quitara 3ptos. Es totalemnte opcional y cada equipo puede decidir si quiere arriesgarse o no. La  progamación de esta opción es la siguiente:
+  Una vez hemos superado los tres niveles tenemos la opcion de contestar una pregunta comodin donde se podran ganar 3ptos o perder 3ptos. Es totalemnte opcional y cada equipo puede decidir si quiere arriesgarse o no. La  progamación de esta opción es la siguiente:
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/comodin.png)
 
 * PREGUNTAS FINALES 
 
-Hay una pregunta final para cada equipo con un valor de 15ptos que consiste en un texto encriptado que se debe resolver. Tenemos dos intentos si respondemos en el primir intento obtendremos la puntuación completa si no se restaran 5ptos por intento.
+  Hay una pregunta final para cada equipo con un valor de 15ptos que consiste en resolver un texto encriptado. Tenemos dos intentos si respondemos en el primer intento obtendremos la puntuación completa si no se restaran 5ptos por intento.
 
 
 ## Recuento final de puntos
@@ -82,7 +82,21 @@ Una vez hemos superado todos los niveles y el duelo final llegamos a una pantall
 
 * Situación en caso de empate 
 
-Si se diera la situación de que ambos equipos tuvieran el mismo número de puntos y por lo tanto estuvieran empatados. Hemos creado un desempate a través de un juego de piedra, papel, tijera donde dos juegadores de ambos equipos se enfrentan por la victoria final.
+  Si se diera la situación de que ambos equipos tuvieran el mismo número de puntos y por lo tanto estuvieran empatados. Hemos creado un desempate a           través de un juego de piedra, papel, tijera donde dos juegadores de ambos equipos se enfrentan por la victoria final.
+
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/piedra%2C%20papel%2C%20tijera.png)
+
+
+
+## Progrmación 
+
+
+En este apartado vamos a comentar tres aspectos de la programación que son: las estructuras, los ficheros y  las funciones utilizadas.
+
+*Estructuras*
+
+
+
 
 
 
