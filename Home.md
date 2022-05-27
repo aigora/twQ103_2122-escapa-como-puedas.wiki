@@ -51,14 +51,14 @@ Una vez superadas las dos preguntas por equipo del nivel fácil pasamos al sigui
 
 #### Nivel Medio
 
-En el nivel medio cambiamos el formato de puntuacion y el de las preguntas, únicamente encontramos una pregunta para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos.
+En el nivel medio cambiamos el formato de puntuación y el de las preguntas, únicamente encontramos una pregunta para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos.
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20medio.png)
 
 
 #### Nivel Difícil
 
-En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamnete en la dificultad y en que ambas preguntas respondemos con una cadena de texto por lo que cambia la programación y damos paso al uso de funciones que explicaremos en los siguientes apartados.
+En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamente en la dificultad y en que ambas preguntas respondemos con una cadena de texto por lo que cambia la programación y damos paso al uso de funciones que explicaremos en los siguientes apartados.
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20dificil%C3%A7.png)
 
@@ -82,7 +82,7 @@ Una vez hemos superado todos los niveles y el duelo final llegamos a una pantall
 
 * Situación en caso de empate 
 
-  Si se diera la situación de que ambos equipos tuvieran el mismo número de puntos y por lo tanto estuvieran empatados. Hemos creado un desempate a           través de un juego de piedra, papel, tijera donde dos juegadores de ambos equipos se enfrentan por la victoria final.
+  Si se diera la situación de que ambos equipos tuvieran el mismo número de puntos y por lo tanto estuvieran empatados. Hemos creado un desempate a           través de un juego de piedra, papel, tijera donde dos jugadores de ambos equipos se enfrentan por la victoria final.
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/piedra%2C%20papel%2C%20tijera.png)
 
