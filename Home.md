@@ -88,7 +88,7 @@ Una vez hemos superado todos los niveles y el duelo final llegamos a una pantall
 
 
 
-## Progrmación 
+## Programación 
 
 
 En este apartado vamos a comentar tres aspectos de la programación que son: las estructuras, los ficheros y  las funciones utilizadas.
@@ -104,6 +104,13 @@ Utilizamos dos estructuras para el registro y la formación de los equipos. Apar
 *Funciones*
 
 Hemos utilizado funciones para las preguntas que se contestan con cadenas de caracteres y de esta manera comparar la repuesta del jugador con la respuesta correcta. 
+
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/funciones.png)
+
+
+*Ficheros*
+
+El uso de ficheros esta aplicado a las instrucciones de juego en el propio menú y a los enunciados de distintas preguntas para que de esta manera ahorrar lineas de codigo y que quede más estructurado y limpio.
 
 
 
