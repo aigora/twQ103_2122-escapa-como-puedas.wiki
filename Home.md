@@ -53,14 +53,14 @@ Una vez superadas las dos preguntas por equipo del nivel fácil pasamos al sigui
 
 #### Nivel Medio
 
-En el nivel medio cambiamos el formato de puntuación y el de las preguntas, únicamente encontramos una pregunta para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos.
+En el nivel medio cambiamos el formato de puntuación y el de las preguntas, encontramos dos preguntas para cada equipo, sin opciones, y tenemos dos intentos para responder. Podemos sumar un máximo de 8ptos y si fallamos se restaran 3ptos por respuesta fallida. En estas preguntas cambia la programación y damos paso al uso de funciones que explicaremos en los siguientes apartados.
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20medio.png)
 
 
 #### Nivel Difícil
 
-En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamente en la dificultad y en que ambas preguntas respondemos con una cadena de texto por lo que cambia la programación y damos paso al uso de funciones que explicaremos en los siguientes apartados.
+En este nivel se repite el formato de pregunta y el de puntuación del nivel medio. La diferencia esta obviamente en la dificultad y en que únicamente habrá una pregunta con un valor de 15ptos que consiste en resolver un texto encriptado y un solo intento para acertarla. Si se falla esta restara 3ptos a la puntuación final.
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/pregunta%20nivel%20dificil%C3%A7.png)
 
@@ -71,10 +71,6 @@ En este nivel se repite el formato de pregunta y el de puntuación del nivel med
   Una vez hemos superado los tres niveles tenemos la opción de contestar una pregunta comodín donde se podrán ganar 3ptos o perder 3ptos. Es totalmente opcional y cada equipo puede decidir si quiere arriesgarse o no. La programación de esta opción es la siguiente:
 
 ![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/comodin.png)
-
-* PREGUNTAS FINALES 
-
-  Hay una pregunta final para cada equipo con un valor de 15ptos que consiste en resolver un texto encriptado. Tenemos dos intentos si respondemos en el primer intento obtendremos la puntuación completa si no se restaran 5ptos por intento.
 
 
 ## Recuento final de puntos
