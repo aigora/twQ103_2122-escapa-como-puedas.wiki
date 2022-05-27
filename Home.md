@@ -95,6 +95,17 @@ En este apartado vamos a comentar tres aspectos de la programación que son: las
 
 *Estructuras*
 
+![](https://github.com/aigora/twQ103_2122-escapa-como-puedas/blob/master/imagenes/estructuras.png)
+
+Utilizamos dos estructuras para el registro y la formación de los equipos. Aparte tenemos una estructura con todas las repuestas y otra de puntos para facilitar el recuento en cada pregunta.
+
+
+
+*Funciones*
+
+Hemos utilizado funciones para las preguntas que se contestan con cadenas de caracteres y de esta manera comparar la repuesta del jugador con la respuesta correcta. 
+
+
 
 
 
